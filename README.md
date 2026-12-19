@@ -1,5 +1,10 @@
 # ePass Next 关机充电
 
+## 已弃用，由 BMC 接管
+
+
+
+
 `charge-init` 是 D1s 关机充电时的 Linux PID 1。普通开机保留 `init=/preinit`。
 充电界面直接用 DRM/KMS 和 C 绘图，无需启动主程序、挂载数据卷或读取用户配置。
 
